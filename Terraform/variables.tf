@@ -1,0 +1,10 @@
+variable "project"       { type = string }
+variable "region"        { type = string }
+variable "azs"           { type = list(string) }
+variable "my_ip_cidr"    { type = string }   # e.g. "123.45.67.89/32"
+variable "key_pair_name" { type = string }
+variable "alert_email"   { type = string }   # used later for SNS
+variable "github_org"    { type = string }   # used later for CI
+variable "github_repo"   { type = string }   # used later for CI
+variable "db_username"   { type = string }   # used later for RDS
+variable "db_password"   { type = string }   # used later for RDS
